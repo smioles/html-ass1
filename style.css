@@ -1,0 +1,12 @@
+* {
+    color: hsla(175, 100%, 50%, 0.329);
+}
+body{
+    /* background-color: rgb(120,49,40); 
+    */
+}
+ body{
+     background-image: url(luke-thornton-Vwgy_Xl94kc-unsplash.jpg);
+     background-size: contain;
+     background-position: top;
+ }
